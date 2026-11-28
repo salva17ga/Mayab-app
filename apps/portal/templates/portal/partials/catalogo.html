@@ -100,10 +100,12 @@
                         <span class="badge text-bg-success mb-2">
                             Disponible
                         </span>
-
-                        <p class="fs-5 fw-semibold mb-3">
-                            ${{ producto.Precio }} mxn
-                        </p>
+                        
+                        {% if producto.Precio %}
+                            <p class="fs-5 fw-semibold mb-3">
+                                ${{ producto.Precio }} mxn
+                            </p>
+                        {% endif %}    
 
                         {% else %}
                         <span class="badge text-bg-warning mb-2">
