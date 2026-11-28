@@ -46,6 +46,9 @@ def art(request):
         productos = Arte.objects.all()
     
     tipo_producto = 'Arte'
+
+    for producto in productos:
+        print(producto.Precio)
     
     return render(request,
                        "portal/art.html",
