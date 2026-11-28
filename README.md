@@ -14,6 +14,7 @@ Aplicación monolítica, debido a su pequeño tamaño todas las rutas y funciona
 Versiones: 
 - 1.0.0: desplegada el 27/9/2026
 - 1.0.1: corrección de motor de autenticación que no permitía que usuarios vieran las posibles acciones correspondientes a su grupo en el admin tras iniciar sesión. | corrección de formulario que mostraba las fotos de cada producto para que si eliminara los registros y los archivos. 
+- 1.0.2: modelo Arte ahora permite guardar registros sin precio (algunos articulos no deben mostrar su precio). 
 
 
 ## Contacto: 
