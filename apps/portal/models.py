@@ -165,7 +165,9 @@ class Arte(models.Model):
                              help_text="Autor o fabricante del producto")
     Precio = models.DecimalField(max_digits=8,
                                  decimal_places=2,
-                                 help_text="Precio del producto")
+                                 help_text="Precio del producto",
+                                 blank=True,
+                                 null=True)
     Disponible = models.BooleanField(blank=True,
                                      default=True,
                                      help_text="Disponible")

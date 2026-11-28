@@ -67,9 +67,11 @@
                     Disponible
                 </span>
 
-                <p class="fs-3 fw-semibold mb-0">
-                    ${{ producto.Precio }} MXN
-                </p>
+                {% if producto.Precio %}
+                    <p class="fs-3 fw-semibold mb-0">
+                        ${{ producto.Precio }} MXN
+                    </p>
+                {% endif %}
 
                 {% else %}
 
